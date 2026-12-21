@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="./assets/now.svg?v=2" width="100%" alt="Right now: building PoolUp, a daily carpooling app for Hyderabad, building a 3D portfolio with React Three Fiber and GLSL, shipping multi-agent systems with Gemini and MCP, solving DSA in Java every day." />
+<img src="./assets/now.svg?v=3" width="100%" alt="Right now: hunting for a paid AI or full-stack internship, leveling up my tech skills one rabbit hole at a time, watching way too many reels, honestly." />
 
 ### Things I've built
 
